@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-
-import '../db/database_helper.dart';
-import '../model/user.dart';
+import 'package:smtechno/db/database_helper.dart';
+import 'package:smtechno/model/user.dart';
 
 class RegisterPage extends StatefulWidget {
   const RegisterPage({super.key});
@@ -19,7 +18,7 @@ class _RegisterPageState extends State<RegisterPage> {
 
   String gender = "";
 
-  bool _submitted = false; // 👈 controls error display
+  bool _submitted = false; // controls error display
 
   @override
   Widget build(BuildContext context) {
@@ -119,7 +118,7 @@ class _RegisterPageState extends State<RegisterPage> {
                 ],
               ),
 
-              // 👇 only show after submit attempt
+              // only show after submit attempt
               if (_submitted && gender.isEmpty)
                 const Padding(
                   padding: EdgeInsets.only(top: 4),

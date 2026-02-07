@@ -16,16 +16,14 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'SQLite Demo',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.deepPurple,
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
         useMaterial3: true,
       ),
 
-      // 🔹 Start app from Registration Page
+      // Start app from Registration Page
       home: const RegisterPage(),
 
-      // 🔹 Optional named routes
+      // Optional named routes
       routes: {
         '/register': (_) => const RegisterPage(),
         '/view': (_) => const ViewUsersPage(),

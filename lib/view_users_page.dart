@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
-
-import '../db/database_helper.dart';
-import '../model/user.dart';
-import 'edit_page.dart';
+import 'package:smtechno/db/database_helper.dart';
+import 'package:smtechno/edit_page.dart';
+import 'package:smtechno/model/user.dart';
 
 class ViewUsersPage extends StatefulWidget {
   const ViewUsersPage({super.key});
